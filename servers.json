@@ -1,0 +1,8 @@
+{
+    "servers": [
+        {
+            "name": "我的私有ANI服务器",
+            "address": "https://xmjjfgwuwrkf.us-west-1.clawcloudrun.com"
+        }
+    ]
+}
